@@ -14,6 +14,606 @@ p#listrow_defensew[data-state="5"]::after {
   text-decoration: blink;
 }
 
+p#listrow_attackw[data-state="300"]::after,
+p#listrow_defensew[data-state="300"]::after {
+  content: " (300%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="299"]::after,
+p#listrow_defensew[data-state="299"]::after {
+  content: " (299%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="298"]::after,
+p#listrow_defensew[data-state="298"]::after {
+  content: " (298%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="297"]::after,
+p#listrow_defensew[data-state="297"]::after {
+  content: " (297%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="296"]::after,
+p#listrow_defensew[data-state="296"]::after {
+  content: " (296%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="295"]::after,
+p#listrow_defensew[data-state="295"]::after {
+  content: " (295%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="294"]::after,
+p#listrow_defensew[data-state="294"]::after {
+  content: " (294%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="293"]::after,
+p#listrow_defensew[data-state="293"]::after {
+  content: " (293%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="292"]::after,
+p#listrow_defensew[data-state="292"]::after {
+  content: " (292%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="291"]::after,
+p#listrow_defensew[data-state="291"]::after {
+  content: " (291%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="290"]::after,
+p#listrow_defensew[data-state="290"]::after {
+  content: " (290%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="289"]::after,
+p#listrow_defensew[data-state="289"]::after {
+  content: " (289%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="288"]::after,
+p#listrow_defensew[data-state="288"]::after {
+  content: " (288%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="287"]::after,
+p#listrow_defensew[data-state="287"]::after {
+  content: " (287%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="286"]::after,
+p#listrow_defensew[data-state="286"]::after {
+  content: " (286%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="285"]::after,
+p#listrow_defensew[data-state="285"]::after {
+  content: " (285%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="284"]::after,
+p#listrow_defensew[data-state="284"]::after {
+  content: " (284%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="283"]::after,
+p#listrow_defensew[data-state="283"]::after {
+  content: " (283%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="282"]::after,
+p#listrow_defensew[data-state="282"]::after {
+  content: " (282%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="281"]::after,
+p#listrow_defensew[data-state="281"]::after {
+  content: " (281%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="280"]::after,
+p#listrow_defensew[data-state="280"]::after {
+  content: " (280%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="279"]::after,
+p#listrow_defensew[data-state="279"]::after {
+  content: " (279%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="278"]::after,
+p#listrow_defensew[data-state="278"]::after {
+  content: " (278%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="277"]::after,
+p#listrow_defensew[data-state="277"]::after {
+  content: " (277%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="276"]::after,
+p#listrow_defensew[data-state="276"]::after {
+  content: " (276%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="275"]::after,
+p#listrow_defensew[data-state="275"]::after {
+  content: " (275%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="274"]::after,
+p#listrow_defensew[data-state="274"]::after {
+  content: " (274%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="273"]::after,
+p#listrow_defensew[data-state="273"]::after {
+  content: " (273%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="272"]::after,
+p#listrow_defensew[data-state="272"]::after {
+  content: " (272%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="271"]::after,
+p#listrow_defensew[data-state="271"]::after {
+  content: " (271%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="270"]::after,
+p#listrow_defensew[data-state="270"]::after {
+  content: " (270%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="269"]::after,
+p#listrow_defensew[data-state="269"]::after {
+  content: " (269%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="268"]::after,
+p#listrow_defensew[data-state="268"]::after {
+  content: " (268%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="267"]::after,
+p#listrow_defensew[data-state="267"]::after {
+  content: " (267%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="266"]::after,
+p#listrow_defensew[data-state="266"]::after {
+  content: " (266%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="265"]::after,
+p#listrow_defensew[data-state="265"]::after {
+  content: " (265%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="264"]::after,
+p#listrow_defensew[data-state="264"]::after {
+  content: " (264%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="263"]::after,
+p#listrow_defensew[data-state="263"]::after {
+  content: " (263%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="262"]::after,
+p#listrow_defensew[data-state="262"]::after {
+  content: " (262%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="261"]::after,
+p#listrow_defensew[data-state="261"]::after {
+  content: " (261%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="260"]::after,
+p#listrow_defensew[data-state="260"]::after {
+  content: " (260%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="259"]::after,
+p#listrow_defensew[data-state="259"]::after {
+  content: " (259%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="258"]::after,
+p#listrow_defensew[data-state="258"]::after {
+  content: " (258%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="257"]::after,
+p#listrow_defensew[data-state="257"]::after {
+  content: " (257%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="256"]::after,
+p#listrow_defensew[data-state="256"]::after {
+  content: " (256%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="255"]::after,
+p#listrow_defensew[data-state="255"]::after {
+  content: " (255%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="254"]::after,
+p#listrow_defensew[data-state="254"]::after {
+  content: " (254%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="253"]::after,
+p#listrow_defensew[data-state="253"]::after {
+  content: " (253%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="252"]::after,
+p#listrow_defensew[data-state="252"]::after {
+  content: " (252%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="251"]::after,
+p#listrow_defensew[data-state="251"]::after {
+  content: " (251%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="250"]::after,
+p#listrow_defensew[data-state="250"]::after {
+  content: " (250%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="249"]::after,
+p#listrow_defensew[data-state="249"]::after {
+  content: " (249%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="248"]::after,
+p#listrow_defensew[data-state="248"]::after {
+  content: " (248%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="247"]::after,
+p#listrow_defensew[data-state="247"]::after {
+  content: " (247%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="246"]::after,
+p#listrow_defensew[data-state="246"]::after {
+  content: " (246%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="245"]::after,
+p#listrow_defensew[data-state="245"]::after {
+  content: " (245%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="244"]::after,
+p#listrow_defensew[data-state="244"]::after {
+  content: " (244%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="243"]::after,
+p#listrow_defensew[data-state="243"]::after {
+  content: " (243%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="242"]::after,
+p#listrow_defensew[data-state="242"]::after {
+  content: " (242%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="241"]::after,
+p#listrow_defensew[data-state="241"]::after {
+  content: " (241%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="240"]::after,
+p#listrow_defensew[data-state="240"]::after {
+  content: " (240%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="239"]::after,
+p#listrow_defensew[data-state="239"]::after {
+  content: " (239%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="238"]::after,
+p#listrow_defensew[data-state="238"]::after {
+  content: " (238%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="237"]::after,
+p#listrow_defensew[data-state="237"]::after {
+  content: " (237%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="236"]::after,
+p#listrow_defensew[data-state="236"]::after {
+  content: " (236%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="235"]::after,
+p#listrow_defensew[data-state="235"]::after {
+  content: " (235%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="234"]::after,
+p#listrow_defensew[data-state="234"]::after {
+  content: " (234%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="233"]::after,
+p#listrow_defensew[data-state="233"]::after {
+  content: " (233%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="232"]::after,
+p#listrow_defensew[data-state="232"]::after {
+  content: " (232%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="231"]::after,
+p#listrow_defensew[data-state="231"]::after {
+  content: " (231%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="230"]::after,
+p#listrow_defensew[data-state="230"]::after {
+  content: " (230%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="229"]::after,
+p#listrow_defensew[data-state="229"]::after {
+  content: " (229%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="228"]::after,
+p#listrow_defensew[data-state="228"]::after {
+  content: " (228%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="227"]::after,
+p#listrow_defensew[data-state="227"]::after {
+  content: " (227%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="226"]::after,
+p#listrow_defensew[data-state="226"]::after {
+  content: " (226%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="225"]::after,
+p#listrow_defensew[data-state="225"]::after {
+  content: " (225%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="224"]::after,
+p#listrow_defensew[data-state="224"]::after {
+  content: " (224%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="223"]::after,
+p#listrow_defensew[data-state="223"]::after {
+  content: " (223%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="222"]::after,
+p#listrow_defensew[data-state="222"]::after {
+  content: " (222%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="221"]::after,
+p#listrow_defensew[data-state="221"]::after {
+  content: " (221%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="220"]::after,
+p#listrow_defensew[data-state="220"]::after {
+  content: " (220%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="219"]::after,
+p#listrow_defensew[data-state="219"]::after {
+  content: " (219%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="218"]::after,
+p#listrow_defensew[data-state="218"]::after {
+  content: " (218%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="217"]::after,
+p#listrow_defensew[data-state="217"]::after {
+  content: " (217%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="216"]::after,
+p#listrow_defensew[data-state="216"]::after {
+  content: " (216%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="215"]::after,
+p#listrow_defensew[data-state="215"]::after {
+  content: " (215%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="214"]::after,
+p#listrow_defensew[data-state="214"]::after {
+  content: " (214%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="213"]::after,
+p#listrow_defensew[data-state="213"]::after {
+  content: " (213%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="212"]::after,
+p#listrow_defensew[data-state="212"]::after {
+  content: " (212%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="211"]::after,
+p#listrow_defensew[data-state="211"]::after {
+  content: " (211%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="210"]::after,
+p#listrow_defensew[data-state="210"]::after {
+  content: " (210%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="209"]::after,
+p#listrow_defensew[data-state="209"]::after {
+  content: " (209%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="208"]::after,
+p#listrow_defensew[data-state="208"]::after {
+  content: " (208%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="207"]::after,
+p#listrow_defensew[data-state="207"]::after {
+  content: " (207%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="206"]::after,
+p#listrow_defensew[data-state="206"]::after {
+  content: " (206%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="205"]::after,
+p#listrow_defensew[data-state="205"]::after {
+  content: " (205%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="204"]::after,
+p#listrow_defensew[data-state="204"]::after {
+  content: " (204%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="203"]::after,
+p#listrow_defensew[data-state="203"]::after {
+  content: " (203%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="202"]::after,
+p#listrow_defensew[data-state="202"]::after {
+  content: " (202%)";
+  color: #329000;
+  font-size: smaller;
+}
+p#listrow_attackw[data-state="201"]::after,
+p#listrow_defensew[data-state="201"]::after {
+  content: " (201%)";
+  color: #329000;
+  font-size: smaller;
+}
 p#listrow_attackw[data-state="200"]::after,
 p#listrow_defensew[data-state="200"]::after {
   content: " (200%)";
