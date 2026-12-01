@@ -1,6 +1,6 @@
 /* Replaces the Fastspell set numbers with their access key letters */
 
-#accessfastheim,
+#fastspell #accessfastheim,
 #fast_spell_set_1,
 #fast_spell_set_2,
 #fast_spell_set_3,
@@ -9,7 +9,7 @@
   font-size: 0;
 }
 
-#accessfastheim::after,
+#fastspell #accessfastheim::after,
 #fast_spell_set_1::after,
 #fast_spell_set_2::after,
 #fast_spell_set_3::after,
@@ -18,7 +18,7 @@
   font-size: 12px;
 }
 
-#accessfastheim::after { content: "Heim [A]"; }
+#fastspell #accessfastheim::after { content: "Heim [A]"; }
 #fast_spell_set_1::after { content: "Q"; }
 #fast_spell_set_2::after { content: "W"; }
 #fast_spell_set_3::after { content: "E"; }
