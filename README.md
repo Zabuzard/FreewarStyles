@@ -259,6 +259,13 @@ angezeigt werden.
 
 ![Automatische Nachricht](https://i.vgy.me/mfn62C.jpg)
 
+### `fastspell_accesskeys.css`
+
+Ersetzt die Zahlen der Schnellzaubersets mit ihren Accesskeys Q, W, E, R, T. So
+dass die Tastenkombination einfacher zu merken ist.
+
+![Fastspell accesskeys](https://i.vgy.me/TA8ftH.jpg)
+
 ## Nutzer definierte Styles
 
 Das Unterverzeichnis
