@@ -1,7 +1,7 @@
 /* Shows current best shop-prices in the banner */
 
 .framebannerbg:before {
-  top: 18px;
+  top: 2px;
   left: 220px;
   position: absolute;
   content: url("https://freewar.zocker.eu/grafik_t.php");
