@@ -1,12 +1,4 @@
 /* Shows current best shop-prices in the banner */
 
-.framebannerbg:before {
-  top: 2px;
-  left: 220px;
-  position: absolute;
-  content: url("https://freewar.zocker.eu/grafik_t.php");
-  width: 350px;
-  height: 75px;
-  mix-blend-mode: screen;
-  opacity: 0.7;
-}
+/* For backwards compatibility we have to preserve this file */
+@import url("https://zabuzard.github.io/FreewarStyles/modules/dark/banner_shop_prices.css");

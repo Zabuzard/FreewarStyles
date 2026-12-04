@@ -39,7 +39,7 @@ Entfernt Ränder im Charakter-Menü und Inventar.
 
 ![Borderless inventory](https://i.vgy.me/9H5T7Q.jpg)
 
-### `compact_inventory.css`
+### `light/compact_inventory.css` und `dark/compact_inventory.css`
 
 Macht das Inventar kompakter. Insbesondere indem Items jeweils nur eine, statt
 zwei Zeilen haben, wodurch die Aktionen in der gleichen Zeile sind.
@@ -194,13 +194,13 @@ Hebt Felder auf der Karte hervor, auf denen der Fischer von Terasi sein kann.
 
 ![Fischer auf Map](https://i.vgy.me/EhhGWt.jpg)
 
-### `banner_shop_prices.css`
+### `light/banner_shop_prices.css` und `dark/banner_shop_prices.css`
 
 Zeigt die aktuell besten Shops für den Verkauf von Items direkt im Banner an.
 
 ![Shop Price Banner](https://i.vgy.me/QoAOVb.jpg)
 
-### `banner_rotating_quests_dungeons.css`
+### `light/banner_rotating_quests_dungeons.css` und `dark/banner_rotating_quests_dungeons.css`
 
 Zeigt Daten zu rotierenden Quests und Dungeons direkt im Banner an.
 

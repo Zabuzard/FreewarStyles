@@ -1,12 +1,4 @@
 /* Shows rotating quest and dungeon data in the banner */
 
-.framebannerbg:after {
-  top: 2px;
-  left: 570px;
-  position: absolute;
-  content: url("https://freewar.zocker.eu/vvvg.php");
-  width: 350px;
-  height: 75px;
-  mix-blend-mode: screen;
-  opacity: 0.5;
-}
+/* For backwards compatibility we have to preserve this file */
+@import url("https://zabuzard.github.io/FreewarStyles/modules/dark/banner_rotating_quests_dungeons.css");
